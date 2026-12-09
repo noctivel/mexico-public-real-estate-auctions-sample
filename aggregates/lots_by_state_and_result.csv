@@ -1,0 +1,154 @@
+state_code,state,result,lots
+01,Aguascalientes,Desierto,282
+01,Aguascalientes,Vendido,65
+01,Aguascalientes,Retirado,7
+01,Aguascalientes,Ganador,1
+02,Baja California,Desierto,4559
+02,Baja California,Vendido,508
+02,Baja California,Retirado,599
+02,Baja California,Baja,28
+02,Baja California,Ganador,19
+03,Baja California Sur,Desierto,1117
+03,Baja California Sur,Vendido,101
+03,Baja California Sur,Retirado,8
+03,Baja California Sur,Baja,2
+03,Baja California Sur,Ganador,1
+04,Campeche,Desierto,877
+04,Campeche,Vendido,233
+04,Campeche,Retirado,44
+04,Campeche,Baja,3
+04,Campeche,Ganador,2
+05,Coahuila,Desierto,1216
+05,Coahuila,Vendido,124
+05,Coahuila,Retirado,40
+05,Coahuila,Baja,9
+05,Coahuila,Ganador,3
+06,Colima,Desierto,264
+06,Colima,Vendido,35
+06,Colima,Retirado,12
+06,Colima,Ganador,2
+07,Chiapas,Desierto,1284
+07,Chiapas,Vendido,139
+07,Chiapas,Retirado,84
+07,Chiapas,Baja,4
+07,Chiapas,Ganador,8
+08,Chihuahua,Desierto,3740
+08,Chihuahua,Vendido,374
+08,Chihuahua,Retirado,253
+08,Chihuahua,Baja,16
+08,Chihuahua,Ganador,4
+09,Ciudad de México,Desierto,586
+09,Ciudad de México,Vendido,108
+09,Ciudad de México,Retirado,25
+09,Ciudad de México,Baja,3
+09,Ciudad de México,Ganador,2
+10,Durango,Desierto,646
+10,Durango,Vendido,100
+10,Durango,Retirado,38
+10,Durango,Baja,6
+11,Guanajuato,Desierto,1714
+11,Guanajuato,Vendido,258
+11,Guanajuato,Retirado,39
+11,Guanajuato,Baja,2
+11,Guanajuato,Ganador,3
+12,Guerrero,Desierto,1021
+12,Guerrero,Vendido,52
+12,Guerrero,Retirado,37
+13,Hidalgo,Desierto,861
+13,Hidalgo,Vendido,56
+13,Hidalgo,Retirado,27
+13,Hidalgo,Baja,3
+13,Hidalgo,Ganador,3
+14,Jalisco,Desierto,2664
+14,Jalisco,Vendido,318
+14,Jalisco,Retirado,154
+14,Jalisco,Baja,9
+14,Jalisco,Ganador,4
+15,Estado de México,Desierto,1817
+15,Estado de México,Vendido,256
+15,Estado de México,Retirado,61
+15,Estado de México,Baja,4
+15,Estado de México,Ganador,2
+16,Michoacán,Desierto,778
+16,Michoacán,Vendido,109
+16,Michoacán,Retirado,21
+16,Michoacán,Baja,2
+17,Morelos,Desierto,447
+17,Morelos,Vendido,77
+17,Morelos,Retirado,19
+17,Morelos,Baja,2
+17,Morelos,Cancelado,1
+18,Nayarit,Desierto,1506
+18,Nayarit,Vendido,201
+18,Nayarit,Retirado,71
+18,Nayarit,Baja,3
+18,Nayarit,Ganador,3
+19,Nuevo León,Desierto,434
+19,Nuevo León,Vendido,50
+19,Nuevo León,Retirado,11
+19,Nuevo León,Ganador,1
+20,Oaxaca,Desierto,923
+20,Oaxaca,Vendido,71
+20,Oaxaca,Retirado,76
+20,Oaxaca,Baja,1
+20,Oaxaca,Ganador,1
+21,Puebla,Desierto,1108
+21,Puebla,Vendido,112
+21,Puebla,Retirado,73
+22,Querétaro,Desierto,507
+22,Querétaro,Vendido,151
+22,Querétaro,Retirado,24
+22,Querétaro,Ganador,2
+23,Quintana Roo,Desierto,946
+23,Quintana Roo,Vendido,128
+23,Quintana Roo,Retirado,103
+23,Quintana Roo,Baja,4
+23,Quintana Roo,Ganador,6
+24,San Luis Potosí,Desierto,966
+24,San Luis Potosí,Vendido,139
+24,San Luis Potosí,Retirado,26
+24,San Luis Potosí,Baja,2
+24,San Luis Potosí,Ganador,4
+25,Sinaloa,Desierto,1696
+25,Sinaloa,Vendido,239
+25,Sinaloa,Retirado,72
+25,Sinaloa,Baja,13
+25,Sinaloa,Ganador,4
+26,Sonora,Desierto,4600
+26,Sonora,Vendido,577
+26,Sonora,Retirado,655
+26,Sonora,Baja,22
+26,Sonora,Ganador,9
+27,Tabasco,Desierto,539
+27,Tabasco,Vendido,71
+27,Tabasco,Retirado,51
+27,Tabasco,Baja,3
+27,Tabasco,Ganador,2
+28,Tamaulipas,Desierto,2977
+28,Tamaulipas,Vendido,242
+28,Tamaulipas,Retirado,45
+28,Tamaulipas,Baja,5
+28,Tamaulipas,Ganador,7
+29,Tlaxcala,Desierto,242
+29,Tlaxcala,Vendido,39
+29,Tlaxcala,Retirado,67
+29,Tlaxcala,Baja,2
+30,Veracruz,Desierto,2774
+30,Veracruz,Vendido,277
+30,Veracruz,Retirado,303
+30,Veracruz,Baja,2
+30,Veracruz,Ganador,1
+30,Veracruz,Cancelado,1
+31,Yucatán,Desierto,661
+31,Yucatán,Vendido,119
+31,Yucatán,Retirado,29
+31,Yucatán,Baja,3
+31,Yucatán,Ganador,3
+32,Zacatecas,Desierto,936
+32,Zacatecas,Vendido,178
+32,Zacatecas,Retirado,16
+32,Zacatecas,Baja,7
+32,Zacatecas,Ganador,1
+,Not assigned,Desierto,39
+,Not assigned,Vendido,7
+,Not assigned,Baja,1
